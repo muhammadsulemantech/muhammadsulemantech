@@ -1,103 +1,167 @@
 <div align="center">
-
-# Hi, I'm Muhammad Suleman 👋
-
-### Software Engineering Student · Frontend Developer · AI Automation Builder
-
-I build responsive web experiences and practical AI-powered solutions that help turn ideas into useful products.
-
-[Portfolio](https://muhmammad-suleman-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/muhammad-suleman-1bb425350) · [Linktree](https://linktr.ee/muhammadsulemantech) · [Email](mailto:sulemanmunir6752@gmail.com)
-
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=1000&color=6A5ACD&center=true&vCenter=true&width=600&lines=Frontend+Development;AI+Call+Agents+%26+Chatbots;Building+Practical+Digital+Solutions" alt="Typing introduction" />
-
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B1020,45:172554,100:2563EB&text=Muhammad%20Suleman&fontSize=52&fontColor=F8FAFC&fontAlignY=38&desc=Frontend%20Engineering%20%7C%20AI%20Automation%20%7C%20Building%20Useful%20Products&descAlignY=61&descSize=15&animation=fadeIn" alt="Muhammad Suleman — Frontend Engineering and AI Automation" />
+  <br />
+  <a href="https://muhmammad-suleman-portfolio.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/muhammadsulemantech"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:sulemanmunir6752@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://linktr.ee/muhammadsulemantech"><img src="https://img.shields.io/badge/LINKS-Explore-111827?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree" /></a>
+  <br /><br />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=700&lines=I+build+interfaces+people+enjoy+using.;I+turn+repetitive+work+into+intelligent+workflows.;I+like+shipping+real+projects%2C+not+just+ideas." alt="A short introduction" />
 </div>
 
 ---
 
-## 👨‍💻 About Me
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <h2>Hey, I'm Suleman. 👋</h2>
+      <p>
+        I'm a <strong>Software Engineering student at Superior University</strong> focused on frontend development and practical AI automation. I enjoy taking an idea from a rough concept to a polished, working product — shaping the user experience on the front end and connecting the workflows behind it.
+      </p>
+      <p>
+        My work spans responsive web applications, document utilities, e-commerce experiences, AI voice agents, and conversational chatbots. I care about clear interfaces, useful features, maintainable code, and solving problems that exist beyond a demo.
+      </p>
+      <p><strong>Currently:</strong> Building digital products through Tonovox Technologies and continuing to sharpen my software engineering foundations.</p>
+    </td>
+    <td width="42%" valign="top">
+      <h3>At a glance</h3>
+      <ul>
+        <li>🎓 BS Software Engineering · 2025–2029</li>
+        <li>📍 Lahore, Pakistan</li>
+        <li>💻 Frontend development</li>
+        <li>🤖 AI call agents & chatbots</li>
+        <li>🧠 Product thinking & problem solving</li>
+        <li>🤝 Open to meaningful collaborations</li>
+      </ul>
+      <p><a href="https://muhmammad-suleman-portfolio.vercel.app/">View my portfolio →</a></p>
+    </td>
+  </tr>
+</table>
 
-- 🎓 Pursuing a **Bachelor of Software Engineering** at **Superior University, Gold Campus**.
-- 💻 Focused on building responsive websites and user-friendly frontend experiences.
-- 🤖 Working on AI call agents, conversational chatbots, and workflow automation.
-- 🧩 Interested in turning real-world problems into practical software solutions.
-- 🤝 Open to learning, collaboration, internships, and development opportunities.
+## What I Work On
 
-## 🛠️ Tech Stack
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>01 / Frontend Engineering</h3>
+      <p>Responsive websites and web applications with thoughtful layouts, reusable components, and smooth user flows.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>02 / AI Automation</h3>
+      <p>Voice agents, website chatbots, lead qualification, appointment workflows, and practical business automation.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>03 / Product Experience</h3>
+      <p>Turning requirements into clear interfaces through UI thinking, Figma, testing, and iterative improvements.</p>
+    </td>
+  </tr>
+</table>
 
-**Languages & Frontend**
+## Selected Projects
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+These are the products and builds I want visitors to explore first.
 
-**Tools & Platforms**
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 ProfMatch AI</h3>
+      <p><strong>Academic research discovery & outreach platform</strong></p>
+      <p>Helps graduate applicants discover relevant professors, explore research alignment, and prepare more informed academic outreach.</p>
+      <p><sub>Professor discovery · Research matching · AI-assisted drafts · Outreach tracking</sub></p>
+      <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code></p>
+      <a href="https://profmatchai.vercel.app/">Explore ProfMatch AI ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📄 DocSwift Converter</h3>
+      <p><strong>Online document, PDF & image toolkit</strong></p>
+      <p>A practical file utility platform for converting, compressing, merging, and managing everyday document and image formats — without requiring an account.</p>
+      <p><sub>PDF tools · Document conversion · Image utilities · Simple workflows</sub></p>
+      <p><code>Next.js</code> <code>JavaScript</code> <code>Tailwind CSS</code></p>
+      <a href="https://www.docswiftconverter.com/">Visit DocSwift ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🤖 Tonovox Technologies</h3>
+      <p><strong>AI solutions for smarter business workflows</strong></p>
+      <p>A technology venture focused on AI call agents, conversational chatbots, appointment booking, and connected business workflows.</p>
+      <p><sub>Voice AI · Chatbots · Lead qualification · CRM workflows</sub></p>
+      <p><code>Next.js</code> <code>Conversational AI</code> <code>Webhooks</code></p>
+      <a href="https://tonovox-one.vercel.app/">Explore Tonovox ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛍️ TRIO Store</h3>
+      <p><strong>Modern e-commerce frontend experience</strong></p>
+      <p>A storefront concept for electronics and accessories, with product categories, a clean catalog experience, and interactive cart functionality.</p>
+      <p><sub>Product catalog · Shopping cart · Responsive interface</sub></p>
+      <p><code>React</code> <code>Vite</code> <code>JavaScript</code></p>
+      <a href="https://triostore.vercel.app/">Visit TRIO Store ↗</a>
+    </td>
+  </tr>
+</table>
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+## Tech Stack & Tools
 
-**Areas of Interest**
+<p><strong>Development</strong></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,cpp,react,nextjs,tailwind" alt="HTML, CSS, JavaScript, TypeScript, C++, React, Next.js and Tailwind CSS" />
+</p>
+<p><strong>Tools & Platforms</strong></p>
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,figma,vscode,vercel,supabase,postman" alt="Git, GitHub, Figma, VS Code, Vercel, Supabase and Postman" />
+</p>
 
-`Frontend Development` · `AI Automation` · `Conversational AI` · `Responsive UI` · `Workflow Automation`
+<p><strong>Areas I'm exploring</strong></p>
+<p>
+  <img src="https://img.shields.io/badge/AI%20Automation-1F2937?style=flat-square" alt="AI Automation" />
+  <img src="https://img.shields.io/badge/Conversational%20AI-1F2937?style=flat-square" alt="Conversational AI" />
+  <img src="https://img.shields.io/badge/REST%20APIs-1F2937?style=flat-square" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/Responsive%20UI-1F2937?style=flat-square" alt="Responsive UI" />
+  <img src="https://img.shields.io/badge/Software%20Design-1F2937?style=flat-square" alt="Software Design" />
+</p>
 
-## 🚀 Featured Projects
+## Experience & Education
 
-### 1. ProfMatch AI
-An AI-powered academic outreach platform that helps students discover professors, explore research interests, and prepare personalized outreach.
+| Period | Role / Institution | Focus |
+|:--|:--|:--|
+| 2026 – Present | **Tonovox Technologies** · Owner & Technology Lead | Conversational AI, voice agents, chatbots, and workflow automation |
+| Jun – Sep 2026 | **Gezora.Ai** · Business Development Intern | B2B outreach, lead generation, market research, and AI solutions |
+| Apr – May 2026 | **Developer Hub Corporation** · Front-End Web Development Intern | HTML, CSS, responsive interfaces, and frontend fundamentals |
+| 2025 – 2029 | **Superior University, Gold Campus** · BS Software Engineering | Software engineering, programming, and application development |
 
-**Tech:** Next.js · TypeScript · Tailwind CSS
-
-[🌐 Live Demo](https://profmatchai.vercel.app)
-
-### 2. DocSwift Converter
-An online document and image utility platform with tools for converting, compressing, and managing files.
-
-**Tech:** Next.js · JavaScript · Tailwind CSS
-
-[🌐 Visit Website](https://www.docswiftconverter.com)
-
-### 3. Tonovox Technologies
-A technology venture focused on AI call agents, website chatbots, and business workflow automation.
-
-**Focus:** Conversational AI · Voice Agents · Chatbots · Automation
-
-[🌐 Visit Website](https://tonovox-one.vercel.app)
-
-### 4. Trio Store
-A responsive e-commerce frontend concept for browsing electronics and accessories, with product categories and an interactive shopping cart.
-
-**Tech:** React · Vite · JavaScript
-
-[🌐 Live Store](https://triostore.vercel.app)
-
-## 📈 GitHub Overview
+## GitHub Snapshot
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=muhammadsulemantech&show_icons=true&hide_border=true&rank_icon=github&theme=transparent" alt="Muhammad Suleman's GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadsulemantech&layout=compact&hide_border=true&theme=transparent" alt="Most used programming languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=muhammadsulemantech&show_icons=true&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&icon_color=60A5FA" alt="GitHub profile statistics" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadsulemantech&layout=compact&hide_border=true&langs_count=8&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9" alt="Most used languages" />
+  <br />
+  <img width="75%" src="https://streak-stats.demolab.com?user=muhammadsulemantech&hide_border=true&background=0D1117&ring=60A5FA&fire=F59E0B&currStreakLabel=60A5FA&sideLabels=C9D1D9&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=8B949E" alt="GitHub contribution streak" />
 </div>
 
-## 🤝 Let's Connect
+## A Few Things I Value
 
-I'm always happy to connect with developers, learn from others, and explore interesting projects.
+- **Build for usefulness.** A project should solve a clear problem, not just look impressive in a screenshot.
+- **Keep learning by shipping.** I learn best by building, testing, improving, and sharing real work.
+- **Make complexity feel simple.** Good interfaces and thoughtful automation should make people's work easier.
 
-- **LinkedIn:** [linkedin.com/in/muhammad-suleman-1bb425350](https://www.linkedin.com/in/muhammad-suleman-1bb425350)
-- **Portfolio:** [muhmammad-suleman-portfolio.vercel.app](https://muhmammad-suleman-portfolio.vercel.app/)
-- **Tonovox:** [tonovox-one.vercel.app](https://tonovox-one.vercel.app/)
-- **DocSwift:** [docswiftconverter.com](https://www.docswiftconverter.com/)
-- **WhatsApp:** [Message me](https://wa.me/923032951823)
-- **Email:** [sulemanmunir6752@gmail.com](mailto:sulemanmunir6752@gmail.com)
+## Let's Connect
+
+I'm open to connecting with developers, founders, and teams working on useful products — especially frontend applications and AI-powered workflows.
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/muhammadsulemantech"><img src="https://img.shields.io/badge/LinkedIn-Muhammad%20Suleman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:sulemanmunir6752@gmail.com"><img src="https://img.shields.io/badge/Email-sulemanmunir6752%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://wa.me/923032951823"><img src="https://img.shields.io/badge/WhatsApp-Message%20me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
+  <a href="https://linktr.ee/muhammadsulemantech"><img src="https://img.shields.io/badge/Linktree-All%20my%20links-43E55E?style=for-the-badge&logo=linktree&logoColor=111111" alt="Linktree" /></a>
+  <br /><br />
+  <a href="https://muhmammad-suleman-portfolio.vercel.app/"><strong>Portfolio</strong></a> ·
+  <a href="https://github.com/muhammadsulemantech"><strong>GitHub</strong></a> ·
+  <a href="https://tonovox-one.vercel.app/"><strong>Tonovox Technologies</strong></a> ·
+  <a href="https://www.docswiftconverter.com/"><strong>DocSwift</strong></a>
+</div>
 
 ---
 
 <div align="center">
-
-*Thanks for visiting my profile! Feel free to explore my repositories and connect.*
-
+  <sub>Designed with purpose. Built with curiosity. Improved with every project.</sub>
 </div>
