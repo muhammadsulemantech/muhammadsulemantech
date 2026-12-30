@@ -1,167 +1,57 @@
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B1020,45:172554,100:2563EB&text=Muhammad%20Suleman&fontSize=52&fontColor=F8FAFC&fontAlignY=38&desc=Frontend%20Engineering%20%7C%20AI%20Automation%20%7C%20Building%20Useful%20Products&descAlignY=61&descSize=15&animation=fadeIn" alt="Muhammad Suleman — Frontend Engineering and AI Automation" />
-  <br />
-  <a href="https://muhmammad-suleman-portfolio.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/muhammadsulemantech"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:sulemanmunir6752@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://linktr.ee/muhammadsulemantech"><img src="https://img.shields.io/badge/LINKS-Explore-111827?style=for-the-badge&logo=linktree&logoColor=white" alt="Linktree" /></a>
-  <br /><br />
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=700&lines=I+build+interfaces+people+enjoy+using.;I+turn+repetitive+work+into+intelligent+workflows.;I+like+shipping+real+projects%2C+not+just+ideas." alt="A short introduction" />
-</div>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Muhammad Suleman</h1>
 
----
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-<table>
-  <tr>
-    <td width="58%" valign="top">
-      <h2>Hey, I'm Suleman. 👋</h2>
-      <p>
-        I'm a <strong>Software Engineering student at Superior University</strong> focused on frontend development and practical AI automation. I enjoy taking an idea from a rough concept to a polished, working product — shaping the user experience on the front end and connecting the workflows behind it.
-      </p>
-      <p>
-        My work spans responsive web applications, document utilities, e-commerce experiences, AI voice agents, and conversational chatbots. I care about clear interfaces, useful features, maintainable code, and solving problems that exist beyond a demo.
-      </p>
-      <p><strong>Currently:</strong> Building digital products through Tonovox Technologies and continuing to sharpen my software engineering foundations.</p>
-    </td>
-    <td width="42%" valign="top">
-      <h3>At a glance</h3>
-      <ul>
-        <li>🎓 BS Software Engineering · 2025–2029</li>
-        <li>📍 Lahore, Pakistan</li>
-        <li>💻 Frontend development</li>
-        <li>🤖 AI call agents & chatbots</li>
-        <li>🧠 Product thinking & problem solving</li>
-        <li>🤝 Open to meaningful collaborations</li>
-      </ul>
-      <p><a href="https://muhmammad-suleman-portfolio.vercel.app/">View my portfolio →</a></p>
-    </td>
-  </tr>
-</table>
+## 📌 About Me
+- 💡 <em>✏️ A sentence about you and what you do.</em>
 
-## What I Work On
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3>01 / Frontend Engineering</h3>
-      <p>Responsive websites and web applications with thoughtful layouts, reusable components, and smooth user flows.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>02 / AI Automation</h3>
-      <p>Voice agents, website chatbots, lead qualification, appointment workflows, and practical business automation.</p>
-    </td>
-    <td width="33%" valign="top">
-      <h3>03 / Product Experience</h3>
-      <p>Turning requirements into clear interfaces through UI thinking, Figma, testing, and iterative improvements.</p>
-    </td>
-  </tr>
-</table>
-
-## Selected Projects
-
-These are the products and builds I want visitors to explore first.
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎓 ProfMatch AI</h3>
-      <p><strong>Academic research discovery & outreach platform</strong></p>
-      <p>Helps graduate applicants discover relevant professors, explore research alignment, and prepare more informed academic outreach.</p>
-      <p><sub>Professor discovery · Research matching · AI-assisted drafts · Outreach tracking</sub></p>
-      <p><code>Next.js</code> <code>TypeScript</code> <code>Tailwind CSS</code></p>
-      <a href="https://profmatchai.vercel.app/">Explore ProfMatch AI ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>📄 DocSwift Converter</h3>
-      <p><strong>Online document, PDF & image toolkit</strong></p>
-      <p>A practical file utility platform for converting, compressing, merging, and managing everyday document and image formats — without requiring an account.</p>
-      <p><sub>PDF tools · Document conversion · Image utilities · Simple workflows</sub></p>
-      <p><code>Next.js</code> <code>JavaScript</code> <code>Tailwind CSS</code></p>
-      <a href="https://www.docswiftconverter.com/">Visit DocSwift ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🤖 Tonovox Technologies</h3>
-      <p><strong>AI solutions for smarter business workflows</strong></p>
-      <p>A technology venture focused on AI call agents, conversational chatbots, appointment booking, and connected business workflows.</p>
-      <p><sub>Voice AI · Chatbots · Lead qualification · CRM workflows</sub></p>
-      <p><code>Next.js</code> <code>Conversational AI</code> <code>Webhooks</code></p>
-      <a href="https://tonovox-one.vercel.app/">Explore Tonovox ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🛍️ TRIO Store</h3>
-      <p><strong>Modern e-commerce frontend experience</strong></p>
-      <p>A storefront concept for electronics and accessories, with product categories, a clean catalog experience, and interactive cart functionality.</p>
-      <p><sub>Product catalog · Shopping cart · Responsive interface</sub></p>
-      <p><code>React</code> <code>Vite</code> <code>JavaScript</code></p>
-      <a href="https://triostore.vercel.app/">Visit TRIO Store ↗</a>
-    </td>
-  </tr>
-</table>
-
-## Tech Stack & Tools
-
-<p><strong>Development</strong></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,cpp,react,nextjs,tailwind" alt="HTML, CSS, JavaScript, TypeScript, C++, React, Next.js and Tailwind CSS" />
-</p>
-<p><strong>Tools & Platforms</strong></p>
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,figma,vscode,vercel,supabase,postman" alt="Git, GitHub, Figma, VS Code, Vercel, Supabase and Postman" />
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=muhammadsulemantech"><img src="https://www.gitskins.com/api/section/stats?username=muhammadsulemantech&theme=github-dark&mode=dark" alt="muhammadsulemantech's GitHub Stats" width="49%" /></a>
+  <img src="https://streak-stats.demolab.com/?user=muhammadsulemantech&theme=nightowl&hide_border=true&cache_seconds=86400" alt="muhammadsulemantech's GitHub Streak" width="49%" />
 </p>
 
-<p><strong>Areas I'm exploring</strong></p>
-<p>
-  <img src="https://img.shields.io/badge/AI%20Automation-1F2937?style=flat-square" alt="AI Automation" />
-  <img src="https://img.shields.io/badge/Conversational%20AI-1F2937?style=flat-square" alt="Conversational AI" />
-  <img src="https://img.shields.io/badge/REST%20APIs-1F2937?style=flat-square" alt="REST APIs" />
-  <img src="https://img.shields.io/badge/Responsive%20UI-1F2937?style=flat-square" alt="Responsive UI" />
-  <img src="https://img.shields.io/badge/Software%20Design-1F2937?style=flat-square" alt="Software Design" />
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=muhammadsulemantech&theme=github-dark&mode=dark" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=muhammadsulemantech&theme=github-dark&mode=dark" alt="Muhammad Suleman's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=muhammadsulemantech&theme=github-dark&mode=dark" alt="muhammadsulemantech's Activity Graph" />
 </p>
 
-## Experience & Education
+## 🛠️ Languages & Tools
 
-| Period | Role / Institution | Focus |
-|:--|:--|:--|
-| 2026 – Present | **Tonovox Technologies** · Owner & Technology Lead | Conversational AI, voice agents, chatbots, and workflow automation |
-| Jun – Sep 2026 | **Gezora.Ai** · Business Development Intern | B2B outreach, lead generation, market research, and AI solutions |
-| Apr – May 2026 | **Developer Hub Corporation** · Front-End Web Development Intern | HTML, CSS, responsive interfaces, and frontend fundamentals |
-| 2025 – 2029 | **Superior University, Gold Campus** · BS Software Engineering | Software engineering, programming, and application development |
+> ## Programming Languages
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="C++" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="48" height="48" style="margin: 4px;" /></p>
 
-## GitHub Snapshot
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=muhammadsulemantech&show_icons=true&hide_border=true&rank_icon=github&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9&icon_color=60A5FA" alt="GitHub profile statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=muhammadsulemantech&layout=compact&hide_border=true&langs_count=8&bg_color=0D1117&title_color=60A5FA&text_color=C9D1D9" alt="Most used languages" />
-  <br />
-  <img width="75%" src="https://streak-stats.demolab.com?user=muhammadsulemantech&hide_border=true&background=0D1117&ring=60A5FA&fire=F59E0B&currStreakLabel=60A5FA&sideLabels=C9D1D9&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=8B949E" alt="GitHub contribution streak" />
-</div>
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-## A Few Things I Value
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-- **Build for usefulness.** A project should solve a clear problem, not just look impressive in a screenshot.
-- **Keep learning by shipping.** I learn best by building, testing, improving, and sharing real work.
-- **Make complexity feel simple.** Good interfaces and thoughtful automation should make people's work easier.
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-## Let's Connect
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="Figma" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/webpack/webpack-original.svg" alt="Webpack" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/vitejsdev/vitejsdev-icon.svg" alt="Vite" width="48" height="48" style="margin: 4px;" /></p>
 
-I'm open to connecting with developers, founders, and teams working on useful products — especially frontend applications and AI-powered workflows.
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:you@example.com" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/muhammadsulemantech"><img src="https://img.shields.io/badge/LinkedIn-Muhammad%20Suleman-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:sulemanmunir6752@gmail.com"><img src="https://img.shields.io/badge/Email-sulemanmunir6752%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://wa.me/923032951823"><img src="https://img.shields.io/badge/WhatsApp-Message%20me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-  <a href="https://linktr.ee/muhammadsulemantech"><img src="https://img.shields.io/badge/Linktree-All%20my%20links-43E55E?style=for-the-badge&logo=linktree&logoColor=111111" alt="Linktree" /></a>
-  <br /><br />
-  <a href="https://muhmammad-suleman-portfolio.vercel.app/"><strong>Portfolio</strong></a> ·
-  <a href="https://github.com/muhammadsulemantech"><strong>GitHub</strong></a> ·
-  <a href="https://tonovox-one.vercel.app/"><strong>Tonovox Technologies</strong></a> ·
-  <a href="https://www.docswiftconverter.com/"><strong>DocSwift</strong></a>
-</div>
-
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://www.gitskins.com/api/section/heatmap?username=muhammadsulemantech&theme=github-dark&mode=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=muhammadsulemantech&theme=github-dark&mode=dark" />
+  <img alt="github-snake" src="https://www.gitskins.com/api/section/heatmap?username=muhammadsulemantech&theme=github-dark&mode=dark" />
+</picture>
 
 <div align="center">
-  <sub>Designed with purpose. Built with curiosity. Improved with every project.</sub>
+  <!---->
 </div>
+
+<p align="center"><sub>Muhammad Suleman · <a href="https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x">creative dev</a> template by <a href="https://www.gitskins.com/creators/himanshu201031">@himanshu201031</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=muhammadsulemantech">GitSkins</a></sub></p>
